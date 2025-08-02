@@ -1,0 +1,152 @@
+List<Map<String, dynamic>> courses = [
+  {
+    "First": {
+      "GIT 511": {
+        "code": "GIT 511",
+        "title": "PROJECT MANAGEMENT  WITH SIMULATIONS I",
+        "unit": "0",
+        "type": "Compulsory",
+      },
+      "CPE 501": {
+        "code": "CPE 501",
+        "title": "FINAL YEAR PROJECT I",
+        "unit": "3",
+        "type": "Compulsory",
+      },
+      "MEE 515": {
+        "code": "MEE 515",
+        "title": "RESEARCH METHODOLOGY",
+        "unit": "2",
+        "type": "Compulsory",
+      },
+      "CPE 505": {
+        "code": "CPE 505",
+        "title": "INDUSTRIAL APPLICATION STUDIES AND INNOVATIONS",
+        "unit": "3",
+        "type": "Compulsory",
+      },
+      "MEE 511": {
+        "code": "MEE 511",
+        "title": "OPERATIONS MANAGEMENT AND INDUSTRIAL LAW",
+        "unit": "2",
+        "type": "Compulsory",
+      },
+      "CPE 503": {
+        "code": "CPE 503",
+        "title": "EMBEDDED SYSTEMS DESIGN",
+        "unit": "3",
+        "type": "Compulsory",
+      },
+      "CPE 507": {
+        "code": "CPE 507",
+        "title": "ARTIFICIAL NEURAL NETWORK AND PROGRAMMING",
+        "unit": "2",
+        "type": "Compulsory",
+      },
+      "CPE 511": {
+        "code": "CPE 511",
+        "title": "WIRELESS NETWORKS",
+        "unit": "2",
+        "type": "Compulsory",
+      },
+      "CPE 515": {
+        "code": "CPE 515",
+        "title": "CRYPTOGRAPHY PRINCIPLES & APPLICATIONS",
+        "unit": "2",
+        "type": "Elective",
+      },
+      "CPE 517": {
+        "code": "CPE 517",
+        "title": "INTRODUCTION TO MECHATRONICS DESIGN",
+        "unit": "2",
+        "type": "Elective",
+      },
+      "CPE 513": {
+        "code": "CPE 513",
+        "title": "COMPUTER GRAPHICS & ANIMATION",
+        "unit": "2",
+        "type": "Elective",
+      },
+    },
+    "Second": {
+      "CPE 502": {
+        "code": "CPE 502",
+        "title": "FINAL YEAR PROJECT II",
+        "unit": "3",
+        "type": "Compulsory",
+      },
+      "CPE 504": {
+        "code": "CPE 504",
+        "title": "ROBOTICS & AUTOMATION",
+        "unit": "3",
+        "type": "Compulsory",
+      },
+      "CPE 506": {
+        "code": "CPE 506",
+        "title": "MODELLING AND SIMULATION",
+        "unit": "2",
+        "type": "Compulsory",
+      },
+      "CPE 508": {
+        "code": "CPE 508",
+        "title": "DIGITAL IMAGE PROCESSING",
+        "unit": "3",
+        "type": "Compulsory",
+      },
+      "CPE 514": {
+        "code": "CPE 514",
+        "title": "HARDWARE SYSTEMS STUDIES",
+        "unit": "3",
+        "type": "Compulsory",
+      },
+      "GIT 512": {
+        "code": "GIT 512",
+        "title": "PROJECT MANAGEMENT WITH SIMULATIONS II",
+        "unit": "0",
+        "type": "Compulsory",
+      },
+      "CPE 524": {
+        "code": "CPE 524",
+        "title": "TECHNOLOGY POLICY",
+        "unit": "2",
+        "type": "Compulsory",
+      },
+      "CPE 510": {
+        "code": "CPE 510",
+        "title": "MOBILE AND CLOUD COMPUTING",
+        "unit": "2",
+        "type": "Elective",
+      },
+      "CPE 512": {
+        "code": "CPE 512",
+        "title": "INFORMATION SECURITY TECHNIQUES",
+        "unit": "2",
+        "type": "Elective",
+      },
+      "CPE 516": {
+        "code": "CPE 516",
+        "title": "INTELLIGENT SYSTEMS DESIGN",
+        "unit": "2",
+        "type": "Elective",
+      },
+      "CPE 518": {
+        "code": "CPE 518",
+        "title": "HUMAN LANGUAGE  PROCESSING AND APPLICATIONS",
+        "unit": "2",
+        "type": "Elective",
+      },
+      "CPE 520": {
+        "code": "CPE 520",
+        "title": "PROJECT MANAGEMENT",
+        "unit": "2",
+        "type": "Elective",
+      },
+      "CPE 522": {
+        "code": "CPE 522",
+        "title": "CYBERPRENEURSHIP & CYBER LAW",
+        "unit": "2",
+        "type": "Elective",
+      },
+    },
+  },
+];

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "484344134146",
+    "project_id": "run-attendance-app",
+    "storage_bucket": "run-attendance-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484344134146:android:22584ec2c0cb022dc5051b",
+        "android_client_info": {
+          "package_name": "com.example.run_lecturers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2i3JVHTA7731xfHUg-dfEopIgWSf5d3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484344134146:android:05ea26475f93c791c5051b",
+        "android_client_info": {
+          "package_name": "com.example.students_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2i3JVHTA7731xfHUg-dfEopIgWSf5d3U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
